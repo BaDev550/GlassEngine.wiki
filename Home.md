@@ -1,7 +1,7 @@
 ## Welcome to the GlassEngine wiki!
 this wiki is only for **Contributors or Developers** that is helping the engine
 
-still making the wiki...
+<img width="512" height="512" alt="icon-512" src="https://github.com/user-attachments/assets/6807f368-60cc-4d41-9da1-68977794eb12" />
 
 ## Engine types && Macros
 in the [Core File](https://github.com/BaDev550/GlassEngine/blob/master/Engine/Source/GlassEngine/Core/Core.h) you can saw we have defines \
