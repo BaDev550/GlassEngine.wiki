@@ -1,3 +1,4 @@
+## Explanation
 Normally I wouldn't do a new page on logger because u should know how normal loggers work and what they do \
 what they used for but in **GlassEngine** we have some addition from that
 
@@ -42,6 +43,7 @@ namespace ge {
 in this logger class you can see that we are using [spdlog](https://github.com/gabime/spdlog) and wanting to implement sinks after the \
 imgui and GUI classes but for now only thinks u have to know how to use it correct 
 
+## Macros and loggers
 ```cpp
 static inline std::shared_ptr<spdlog::logger> s_coreLogger = nullptr; // Core engine logger (example: memory class errors)
 static inline std::shared_ptr<spdlog::logger> s_graphicsLogger = nullptr; // Graphics and renderer logger (example: RenderContext errors/infos)
